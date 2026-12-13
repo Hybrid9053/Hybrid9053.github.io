@@ -1,8 +1,33 @@
 {
   "owner": "Hybrid9053",
-  "generatedAt": "2026-12-13T08:29:57.178Z",
+  "generatedAt": "2026-12-13T09:56:43.910Z",
   "source": "github-api",
   "repos": [
+    {
+      "name": "ZanExplore-api",
+      "url": "https://github.com/Hybrid9053/ZanExplore-api",
+      "description": "this is web rpoject blue economic",
+      "language": "Java",
+      "languages": [
+        "Java",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "topics": [
+        "portfolio",
+        "status-in-development"
+      ],
+      "portfolio": true,
+      "status": "in-development",
+      "homepage": "https://zan-explore-api.vercel.app/",
+      "homepageVerified": true,
+      "license": "MIT",
+      "stars": 0,
+      "createdAt": "2026-07-16T14:39:09Z",
+      "updatedAt": "2026-12-13T09:56:31Z",
+      "pushedAt": "2026-12-13T09:55:55Z"
+    },
     {
       "name": "industrial_anomaly",
       "url": "https://github.com/Hybrid9053/industrial_anomaly",
@@ -11,15 +36,18 @@
       "languages": [
         "Python"
       ],
-      "topics": [],
-      "portfolio": false,
-      "status": null,
+      "topics": [
+        "portfolio",
+        "status-research"
+      ],
+      "portfolio": true,
+      "status": "research",
       "homepage": null,
       "homepageVerified": false,
       "license": "MIT",
       "stars": 0,
       "createdAt": "2026-09-29T10:22:50Z",
-      "updatedAt": "2026-12-13T07:12:00Z",
+      "updatedAt": "2026-12-13T09:56:29Z",
       "pushedAt": "2026-12-13T07:29:13Z"
     },
     {
@@ -32,38 +60,19 @@
         "CSS",
         "JavaScript"
       ],
-      "topics": [],
-      "portfolio": false,
-      "status": null,
+      "topics": [
+        "portfolio",
+        "status-live"
+      ],
+      "portfolio": true,
+      "status": "live",
       "homepage": null,
       "homepageVerified": false,
       "license": null,
       "stars": 0,
       "createdAt": "2026-08-27T09:41:45Z",
-      "updatedAt": "2026-12-13T07:11:56Z",
+      "updatedAt": "2026-12-13T09:56:33Z",
       "pushedAt": "2026-12-13T07:15:03Z"
-    },
-    {
-      "name": "ZanExplore-api",
-      "url": "https://github.com/Hybrid9053/ZanExplore-api",
-      "description": "this is web rpoject blue economic",
-      "language": "Java",
-      "languages": [
-        "Java",
-        "JavaScript",
-        "HTML",
-        "CSS"
-      ],
-      "topics": [],
-      "portfolio": false,
-      "status": null,
-      "homepage": "https://zan-explore-api.vercel.app/",
-      "homepageVerified": true,
-      "license": "MIT",
-      "stars": 0,
-      "createdAt": "2026-07-16T14:39:09Z",
-      "updatedAt": "2026-12-13T07:11:55Z",
-      "pushedAt": "2026-12-13T07:15:00Z"
     },
     {
       "name": "vdl",
@@ -78,19 +87,21 @@
       "topics": [
         "android",
         "kivy",
+        "portfolio",
         "python",
+        "status-stable",
         "video-downloader",
         "youtube-downloader",
         "yt-dlp"
       ],
-      "portfolio": false,
-      "status": null,
+      "portfolio": true,
+      "status": "stable",
       "homepage": null,
       "homepageVerified": false,
       "license": "MIT",
       "stars": 0,
       "createdAt": "2026-11-29T11:09:23Z",
-      "updatedAt": "2026-12-13T07:12:08Z",
+      "updatedAt": "2026-12-13T09:56:25Z",
       "pushedAt": "2026-12-10T16:48:25Z"
     },
     {
@@ -106,15 +117,18 @@
         "CSS",
         "HTML"
       ],
-      "topics": [],
-      "portfolio": false,
-      "status": null,
+      "topics": [
+        "portfolio",
+        "status-active"
+      ],
+      "portfolio": true,
+      "status": "active",
       "homepage": null,
       "homepageVerified": false,
       "license": "MIT",
       "stars": 0,
       "createdAt": "2026-11-22T11:57:34Z",
-      "updatedAt": "2026-12-13T07:12:06Z",
+      "updatedAt": "2026-12-13T09:56:27Z",
       "pushedAt": "2026-12-06T10:38:39Z"
     },
     {
@@ -128,15 +142,18 @@
         "JavaScript",
         "Python"
       ],
-      "topics": [],
-      "portfolio": false,
-      "status": null,
+      "topics": [
+        "portfolio",
+        "status-live"
+      ],
+      "portfolio": true,
+      "status": "live",
       "homepage": null,
       "homepageVerified": false,
       "license": null,
       "stars": 0,
       "createdAt": "2026-04-10T16:54:49Z",
-      "updatedAt": "2026-12-13T07:12:04Z",
+      "updatedAt": "2026-12-13T09:56:35Z",
       "pushedAt": "2026-11-16T08:39:32Z"
     }
   ]

@@ -360,21 +360,21 @@ const list: Project[] = [
       "Global exception handling with clear error responses",
       "Swagger UI documentation via springdoc-openapi",
       "PostgreSQL and pgAdmin through Docker Compose",
+      "Passwords stored as BCrypt hashes; database credentials read from a git-ignored .env file",
     ],
     sections: [
       {
         heading: "Roadmap",
         bullets: [
-          "Hash passwords with BCrypt and add Spring Security with token authentication",
-          "Move database credentials to environment variables",
+          "Add Spring Security with token authentication and role-based access",
           "Mobile-money payment integration",
-          "Unit and integration tests, then deployment",
+          "Integration tests, then deployment",
         ],
       },
     ],
     stack: ["Java 21", "Spring Boot 3.5", "Spring Data JPA", "PostgreSQL", "Docker Compose", "springdoc-openapi", "JavaScript"],
     securityNote:
-      "A December 2026 review found that user passwords are stored without hashing and that local development database credentials are committed in the repository configuration. The API is not deployed. Password hashing, proper authentication and environment-based secrets are required before any production use.",
+      "A December 2026 review found plain-text passwords and committed local development database credentials. Both are now fixed: passwords are hashed with BCrypt and credentials come from environment variables. The endpoints still have no authentication or access control, and the API is not deployed, so it is not ready for production use.",
     screenshots: [],
     media: ["API documentation (Swagger UI)", "Booking flow"],
     repo: "ZanExplore-api",
