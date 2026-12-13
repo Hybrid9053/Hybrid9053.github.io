@@ -62,7 +62,7 @@ export function Navbar() {
         <div className="flex items-center gap-2">
           <ThemeToggle />
           <Link
-            href="/#contact"
+            href="/contact"
             className="hidden rounded-full bg-fg px-4 py-2 text-sm font-medium text-bg transition-colors hover:bg-accent hover:text-accent-ink sm:inline-flex"
           >
             Let&apos;s talk
@@ -83,7 +83,7 @@ export function Navbar() {
       <div id="mobile-nav" hidden={!open} className="border-t border-line lg:hidden">
         <nav aria-label="Mobile" className="container-x h-[calc(100dvh-4rem)] overflow-y-auto py-6">
           <ul className="grid gap-1">
-            {[...nav, { label: "Contact", href: "/#contact" }].map((item, i) => (
+            {[...nav, { label: "Contact", href: "/contact" }].map((item, i) => (
               <li key={item.href}>
                 <Link
                   href={item.href}

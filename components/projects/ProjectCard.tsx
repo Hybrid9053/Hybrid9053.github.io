@@ -2,9 +2,9 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { StatusBadge, Tag } from "@/components/ui/primitives";
 import { ArchitectureFlow } from "@/components/projects/ArchitectureFlow";
-import { categoryLabels, type Project } from "@/data/projects";
+import { categoryLabels, type IndexedProject } from "@/data/projects";
 
-export function ProjectCard({ project, large = false }: { project: Project; large?: boolean }) {
+export function ProjectCard({ project, large = false }: { project: IndexedProject; large?: boolean }) {
   return (
     <article
       className={`card card-hover group relative flex h-full flex-col p-6 md:p-8 ${large ? "lg:col-span-2" : ""}`}

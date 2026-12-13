@@ -50,10 +50,12 @@ export function Tag({ children }: { children: ReactNode }) {
 }
 
 const statusTone: Record<ProjectStatus, string> = {
-  completed: "text-emerald-400 light:text-emerald-700",
-  "in-development": "text-accent",
+  stable: "text-emerald-400 light:text-emerald-700",
+  live: "text-emerald-400 light:text-emerald-700",
+  active: "text-accent",
   research: "text-accent-2",
-  experimentation: "text-amber-300 light:text-amber-700",
+  experimental: "text-amber-300 light:text-amber-700",
+  "in-development": "text-accent",
   planned: "text-subtle",
 };
 

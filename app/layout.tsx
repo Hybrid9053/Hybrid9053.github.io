@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { Analytics } from "@/components/seo/Analytics";
 import { profile } from "@/data/profile";
 import { site } from "@/lib/site";
+import { verificationMetadata } from "@/lib/seo";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space-grotesk", display: "swap" });
@@ -27,6 +28,7 @@ export const metadata: Metadata = {
     "AI Developer Tanzania",
     "Cybersecurity Specialist Tanzania",
     "ZanHybrid",
+    "Hybrid9053",
   ],
   alternates: { canonical: "/" },
   openGraph: {
@@ -39,6 +41,8 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image", title: site.shortTitle, description: site.description },
   robots: { index: true, follow: true },
+  // Google Search Console / Bing Webmaster Tools tags, only when the env values are set.
+  verification: verificationMetadata(),
   formatDetection: { telephone: false },
 };
 
