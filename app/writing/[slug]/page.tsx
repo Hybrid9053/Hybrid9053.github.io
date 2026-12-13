@@ -5,6 +5,7 @@ import { ArrowLeft, FileText } from "lucide-react";
 import { Tag } from "@/components/ui/primitives";
 import { articles, getArticle } from "@/data/writing";
 import { profile } from "@/data/profile";
+import { defaultShareImage } from "@/lib/seo";
 
 export function generateStaticParams() {
   return articles.map((a) => ({ slug: a.slug }));
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: PageProps<"/writing/[slug]">)
     // Planned outlines are thin content — keep them out of search results until published.
     robots: isPublished ? undefined : { index: false, follow: true },
     openGraph: isPublished
-      ? { type: "article", title: a.title, description: a.summary, publishedTime: a.date, authors: [profile.name] }
+      ? { type: "article", url: `/writing/${a.slug}`, title: a.title, description: a.summary, publishedTime: a.date, authors: [profile.name], images: [defaultShareImage] }
       : undefined,
   };
 }

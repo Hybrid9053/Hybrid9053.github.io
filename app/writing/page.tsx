@@ -1,14 +1,14 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Tag } from "@/components/ui/primitives";
 import { articles } from "@/data/writing";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "Writing",
   description: "Technical writing and engineering notes by Ibrahim Abdalla Sharif on AI systems, efficient ML, APIs and secure networks.",
-  alternates: { canonical: "/writing" },
-};
+  path: "/writing",
+});
 
 export default function WritingPage() {
   const published = articles.filter((a) => a.status === "published");

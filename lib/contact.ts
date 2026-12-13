@@ -1,6 +1,25 @@
 /** Contact form validation — shared by the client form and the API route. */
 
-export const topics = ["Software engineering", "AI development", "Cybersecurity (authorized)", "Technical consulting", "Research / collaboration", "Other"] as const;
+export const COMPANY_TOPIC = "ZanHybrid company services";
+
+export const topics = [
+  "Software engineering",
+  "AI development",
+  "Cybersecurity (authorized)",
+  "Technical consulting",
+  "Research / collaboration",
+  COMPANY_TOPIC,
+  "Other",
+] as const;
+
+/**
+ * Where a validated message is delivered: company enquiries go to ZanHybrid,
+ * everything else to Ibrahim's professional address. Env values override the defaults.
+ */
+export function recipientFor(topic: string, env: Record<string, string | undefined> = {}): string {
+  if (topic === COMPANY_TOPIC) return env.CONTACT_COMPANY_TO_EMAIL?.trim() || "ibrahim@zanhybrid.co.tz";
+  return env.CONTACT_TO_EMAIL?.trim() || "ibrahim@ibrahybrid.me";
+}
 
 export type ContactInput = {
   name: string;
